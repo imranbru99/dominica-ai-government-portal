@@ -1,0 +1,863 @@
+{
+  "name": "Dominica",
+  "slug": "dominica",
+  "iso2": "DM",
+  "accent": "#006B3F",
+  "capital": "Roseau",
+  "officialName": "Commonwealth of Dominica",
+  "tagline": "Roseau parishes and the Kalinago Territory, through Skerrit's cabinet.",
+  "population": "About 72,000",
+  "departmentsOnline": 14,
+  "languages": [
+    "English",
+    "Kwéyòl"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "The current Dominica cabinet, including the blue and green economy and Kalinago upliftment.",
+    "Parish, community and locality, plus the Kalinago Territory.",
+    "Health and wellness, and education with vocational training, are the deep examples."
+  ],
+  "priorityServices": [
+    "prime-minister",
+    "housing",
+    "security",
+    "foreign",
+    "agriculture",
+    "tourism"
+  ],
+  "nationalFocus": "Use Skerrit's combined portfolios, and keep the Kalinago Territory visible in the environment desk and the parish picker.",
+  "geo": {
+    "levels": [
+      "Parish",
+      "Community",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Saint George",
+        "districts": [
+          {
+            "name": "Roseau",
+            "areas": [
+              "Pottersville",
+              "Newtown",
+              "Goodwill"
+            ]
+          },
+          {
+            "name": "Laudat",
+            "areas": [
+              "Laudat",
+              "Trafalgar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint John",
+        "districts": [
+          {
+            "name": "Portsmouth",
+            "areas": [
+              "Lagoon",
+              "Glanvillia"
+            ]
+          },
+          {
+            "name": "Picard",
+            "areas": [
+              "Picard",
+              "Cottage"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint Andrew",
+        "districts": [
+          {
+            "name": "Marigot",
+            "areas": [
+              "Marigot",
+              "Wesley"
+            ]
+          },
+          {
+            "name": "Calibishie",
+            "areas": [
+              "Calibishie",
+              "Woodford Hill"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint Patrick",
+        "districts": [
+          {
+            "name": "Grand Bay",
+            "areas": [
+              "Grand Bay",
+              "Berekua"
+            ]
+          },
+          {
+            "name": "La Plaine",
+            "areas": [
+              "La Plaine",
+              "Delices"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint David",
+        "districts": [
+          {
+            "name": "Castle Bruce",
+            "areas": [
+              "Castle Bruce",
+              "Good Hope"
+            ]
+          },
+          {
+            "name": "Kalinago Territory",
+            "areas": [
+              "Salibia",
+              "Bataca",
+              "Sineku"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint Paul",
+        "districts": [
+          {
+            "name": "Mahaut",
+            "areas": [
+              "Mahaut",
+              "Massacre"
+            ]
+          },
+          {
+            "name": "Canefield",
+            "areas": [
+              "Canefield",
+              "Cochrane"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint Joseph",
+        "districts": [
+          {
+            "name": "Layou",
+            "areas": [
+              "Layou",
+              "Mero"
+            ]
+          },
+          {
+            "name": "Salisbury",
+            "areas": [
+              "Salisbury",
+              "Coulibistrie"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister, commanding the House of Assembly, leads the cabinet.",
+  "executive": "President Sylvanie Burton is head of state and Prime Minister Roosevelt Skerrit leads the cabinet, also holding finance, planning, resilience and telecommunications. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Dominica services for Roosevelt Skerrit's cabinet: health and wellness, education and vocational training, the blue and green economy, and Kalinago upliftment, across the ten parishes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Dominica",
+    "http://dominica.gov.dm/"
+  ],
+  "ministries": [
+    {
+      "slug": "prime-minister",
+      "name": "Office of the Prime Minister — Finance, Planning, Resilience and Telecommunications",
+      "description": "Office of the Prime Minister — Finance, Planning, Resilience and Telecommunications is the desk residents of Commonwealth of Dominica use for Budget address, Resilience project file, and Telecommunications licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Budget address",
+          "description": "Budget address is a live service of Office of the Prime Minister — Finance, Planning, Resilience and Telecommunications. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Resilience project file",
+          "description": "Resilience project file is a live service of Office of the Prime Minister — Finance, Planning, Resilience and Telecommunications. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Telecommunications licence",
+          "description": "Telecommunications licence is a live service of Office of the Prime Minister — Finance, Planning, Resilience and Telecommunications. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Budget address file was sent back because the name on the form does not match the civil register used by Office of the Prime Minister — Finance, Planning, Resilience and Telecommunications.",
+        "The receipt for Resilience project file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Telecommunications licence without travelling twice."
+      ],
+      "documentTips": [
+        "For Budget address, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Resilience project file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Budget address",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Office of the Prime Minister — Finance, Planning, Resilience and Telecommunications. Ask whether Budget address is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Budget address with the name and date already held for Resilience project file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Telecommunications licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "housing",
+      "name": "Ministry of Housing and Urban Development",
+      "description": "Ministry of Housing and Urban Development is the desk residents of Commonwealth of Dominica use for House-lot application, Urban development permit, and Housing repair grant. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "House-lot application",
+          "description": "House-lot application is a live service of Ministry of Housing and Urban Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Urban development permit",
+          "description": "Urban development permit is a live service of Ministry of Housing and Urban Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Housing repair grant",
+          "description": "Housing repair grant is a live service of Ministry of Housing and Urban Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A House-lot application file was sent back because the name on the form does not match the civil register used by Ministry of Housing and Urban Development.",
+        "The receipt for Urban development permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Housing repair grant without travelling twice."
+      ],
+      "documentTips": [
+        "For House-lot application, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Urban development permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File House-lot application",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Housing and Urban Development. Ask whether House-lot application is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for House-lot application with the name and date already held for Urban development permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Housing repair grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "name": "Ministry of National Security and Home Affairs",
+      "description": "Ministry of National Security and Home Affairs is the desk residents of Commonwealth of Dominica use for Police report, Fire-service certificate, and Immigration stamp query. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Police report",
+          "description": "Police report is a live service of Ministry of National Security and Home Affairs. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fire-service certificate",
+          "description": "Fire-service certificate is a live service of Ministry of National Security and Home Affairs. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Immigration stamp query",
+          "description": "Immigration stamp query is a live service of Ministry of National Security and Home Affairs. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Police report file was sent back because the name on the form does not match the civil register used by Ministry of National Security and Home Affairs.",
+        "The receipt for Fire-service certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Immigration stamp query without travelling twice."
+      ],
+      "documentTips": [
+        "For Police report, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fire-service certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police report",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of National Security and Home Affairs. Ask whether Police report is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Police report with the name and date already held for Fire-service certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Immigration stamp query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs, International Business and Diaspora Relations",
+      "description": "Ministry of Foreign Affairs, International Business and Diaspora Relations is the desk residents of Commonwealth of Dominica use for Dominican passport, Apostille, and Diaspora registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Dominican passport",
+          "description": "Dominican passport is a live service of Ministry of Foreign Affairs, International Business and Diaspora Relations. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Ministry of Foreign Affairs, International Business and Diaspora Relations. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Diaspora registration",
+          "description": "Diaspora registration is a live service of Ministry of Foreign Affairs, International Business and Diaspora Relations. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Dominican passport file was sent back because the name on the form does not match the civil register used by Ministry of Foreign Affairs, International Business and Diaspora Relations.",
+        "The receipt for Apostille is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Diaspora registration without travelling twice."
+      ],
+      "documentTips": [
+        "For Dominican passport, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostille, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dominican passport",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Foreign Affairs, International Business and Diaspora Relations. Ask whether Dominican passport is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Dominican passport with the name and date already held for Apostille."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Diaspora registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of the Blue and Green Economy, Agriculture and National Food Security",
+      "description": "Ministry of the Blue and Green Economy, Agriculture and National Food Security is the desk residents of Commonwealth of Dominica use for Farmer registration, Fishing-boat licence, and Food-security input voucher. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Fish",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is a live service of Ministry of the Blue and Green Economy, Agriculture and National Food Security. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fishing-boat licence",
+          "description": "Fishing-boat licence is a live service of Ministry of the Blue and Green Economy, Agriculture and National Food Security. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Food-security input voucher",
+          "description": "Food-security input voucher is a live service of Ministry of the Blue and Green Economy, Agriculture and National Food Security. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Farmer registration file was sent back because the name on the form does not match the civil register used by Ministry of the Blue and Green Economy, Agriculture and National Food Security.",
+        "The receipt for Fishing-boat licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Food-security input voucher without travelling twice."
+      ],
+      "documentTips": [
+        "For Farmer registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fishing-boat licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of the Blue and Green Economy, Agriculture and National Food Security. Ask whether Farmer registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Farmer registration with the name and date already held for Fishing-boat licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Food-security input voucher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "Ministry of Tourism, International Transport and Maritime Initiatives",
+      "description": "Ministry of Tourism, International Transport and Maritime Initiatives is the desk residents of Commonwealth of Dominica use for Tourism-operator licence, Port call clearance, and Ferry schedule notice. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "Tourism-operator licence",
+          "description": "Tourism-operator licence is a live service of Ministry of Tourism, International Transport and Maritime Initiatives. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Port call clearance",
+          "description": "Port call clearance is a live service of Ministry of Tourism, International Transport and Maritime Initiatives. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ferry schedule notice",
+          "description": "Ferry schedule notice is a live service of Ministry of Tourism, International Transport and Maritime Initiatives. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Tourism-operator licence file was sent back because the name on the form does not match the civil register used by Ministry of Tourism, International Transport and Maritime Initiatives.",
+        "The receipt for Port call clearance is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ferry schedule notice without travelling twice."
+      ],
+      "documentTips": [
+        "For Tourism-operator licence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Port call clearance, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tourism-operator licence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Tourism, International Transport and Maritime Initiatives. Ask whether Tourism-operator licence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Tourism-operator licence with the name and date already held for Port call clearance."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ferry schedule notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "youth",
+      "name": "Ministry of Youth Development, Gender Affairs, Seniors' Security and Dominicans with Disabilities",
+      "description": "Ministry of Youth Development, Gender Affairs, Seniors' Security and Dominicans with Disabilities is the desk residents of Commonwealth of Dominica use for Youth programme enrolment, Disability support file, and Senior security benefit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Youth programme enrolment",
+          "description": "Youth programme enrolment is a live service of Ministry of Youth Development, Gender Affairs, Seniors' Security and Dominicans with Disabilities. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Disability support file",
+          "description": "Disability support file is a live service of Ministry of Youth Development, Gender Affairs, Seniors' Security and Dominicans with Disabilities. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Senior security benefit",
+          "description": "Senior security benefit is a live service of Ministry of Youth Development, Gender Affairs, Seniors' Security and Dominicans with Disabilities. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Youth programme enrolment file was sent back because the name on the form does not match the civil register used by Ministry of Youth Development, Gender Affairs, Seniors' Security and Dominicans with Disabilities.",
+        "The receipt for Disability support file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Senior security benefit without travelling twice."
+      ],
+      "documentTips": [
+        "For Youth programme enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Disability support file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth programme enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Youth Development, Gender Affairs, Seniors' Security and Dominicans with Disabilities. Ask whether Youth programme enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Youth programme enrolment with the name and date already held for Disability support file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Senior security benefit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "trade",
+      "name": "Ministry of Trade, Commerce, Entrepreneurship and Export Development",
+      "description": "Ministry of Trade, Commerce, Entrepreneurship and Export Development is the desk residents of Commonwealth of Dominica use for Business-name registration, Export certificate, and Small-business grant. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Business-name registration",
+          "description": "Business-name registration is a live service of Ministry of Trade, Commerce, Entrepreneurship and Export Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Export certificate",
+          "description": "Export certificate is a live service of Ministry of Trade, Commerce, Entrepreneurship and Export Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Small-business grant",
+          "description": "Small-business grant is a live service of Ministry of Trade, Commerce, Entrepreneurship and Export Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Business-name registration file was sent back because the name on the form does not match the civil register used by Ministry of Trade, Commerce, Entrepreneurship and Export Development.",
+        "The receipt for Export certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Small-business grant without travelling twice."
+      ],
+      "documentTips": [
+        "For Business-name registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Export certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business-name registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Trade, Commerce, Entrepreneurship and Export Development. Ask whether Business-name registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Business-name registration with the name and date already held for Export certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Small-business grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "governance",
+      "name": "Ministry of Governance, Public Service Reform and Social Justice",
+      "description": "Ministry of Governance, Public Service Reform and Social Justice is the desk residents of Commonwealth of Dominica use for Public-service vacancy, Citizen complaint, and Ecclesiastical affairs letter. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Public-service vacancy",
+          "description": "Public-service vacancy is a live service of Ministry of Governance, Public Service Reform and Social Justice. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Citizen complaint",
+          "description": "Citizen complaint is a live service of Ministry of Governance, Public Service Reform and Social Justice. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ecclesiastical affairs letter",
+          "description": "Ecclesiastical affairs letter is a live service of Ministry of Governance, Public Service Reform and Social Justice. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Public-service vacancy file was sent back because the name on the form does not match the civil register used by Ministry of Governance, Public Service Reform and Social Justice.",
+        "The receipt for Citizen complaint is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ecclesiastical affairs letter without travelling twice."
+      ],
+      "documentTips": [
+        "For Public-service vacancy, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Citizen complaint, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public-service vacancy",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Governance, Public Service Reform and Social Justice. Ask whether Public-service vacancy is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Public-service vacancy with the name and date already held for Citizen complaint."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ecclesiastical affairs letter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of the Environment, Rural Modernisation and Kalinago Upliftment",
+      "description": "Ministry of the Environment, Rural Modernisation and Kalinago Upliftment is the desk residents of Commonwealth of Dominica use for Environmental clearance, Kalinago Territory development file, and Rural road request. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Environmental clearance",
+          "description": "Environmental clearance is a live service of Ministry of the Environment, Rural Modernisation and Kalinago Upliftment. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kalinago Territory development file",
+          "description": "Kalinago Territory development file is a live service of Ministry of the Environment, Rural Modernisation and Kalinago Upliftment. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Rural road request",
+          "description": "Rural road request is a live service of Ministry of the Environment, Rural Modernisation and Kalinago Upliftment. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Environmental clearance file was sent back because the name on the form does not match the civil register used by Ministry of the Environment, Rural Modernisation and Kalinago Upliftment.",
+        "The receipt for Kalinago Territory development file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Rural road request without travelling twice."
+      ],
+      "documentTips": [
+        "For Environmental clearance, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Kalinago Territory development file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental clearance",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of the Environment, Rural Modernisation and Kalinago Upliftment. Ask whether Environmental clearance is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Environmental clearance with the name and date already held for Kalinago Territory development file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Rural road request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Ministry of Health, Wellness and New Health Investment",
+      "description": "Ministry of Health, Wellness and New Health Investment is the desk residents of Commonwealth of Dominica use for Princess Margaret Hospital referral, Community clinic card, and Wellness screening. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Princess Margaret Hospital referral",
+          "description": "Princess Margaret Hospital referral is a live service of Ministry of Health, Wellness and New Health Investment. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Community clinic card",
+          "description": "Community clinic card is a live service of Ministry of Health, Wellness and New Health Investment. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Wellness screening",
+          "description": "Wellness screening is a live service of Ministry of Health, Wellness and New Health Investment. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Princess Margaret Hospital referral file was sent back because the name on the form does not match the civil register used by Ministry of Health, Wellness and New Health Investment.",
+        "The receipt for Community clinic card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Wellness screening without travelling twice."
+      ],
+      "documentTips": [
+        "For Princess Margaret Hospital referral, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Community clinic card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Princess Margaret Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Health, Wellness and New Health Investment. Ask whether Princess Margaret Hospital referral is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Princess Margaret Hospital referral with the name and date already held for Community clinic card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Wellness screening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Ministry of Public Works and the Digital Economy",
+      "description": "Ministry of Public Works and the Digital Economy is the desk residents of Commonwealth of Dominica use for Road defect report, Building approval, and Digital-service account. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Road defect report",
+          "description": "Road defect report is a live service of Ministry of Public Works and the Digital Economy. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Building approval",
+          "description": "Building approval is a live service of Ministry of Public Works and the Digital Economy. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Digital-service account",
+          "description": "Digital-service account is a live service of Ministry of Public Works and the Digital Economy. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Road defect report file was sent back because the name on the form does not match the civil register used by Ministry of Public Works and the Digital Economy.",
+        "The receipt for Building approval is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Digital-service account without travelling twice."
+      ],
+      "documentTips": [
+        "For Road defect report, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Building approval, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road defect report",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Public Works and the Digital Economy. Ask whether Road defect report is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Road defect report with the name and date already held for Building approval."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Digital-service account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Sports, Culture and Community Development",
+      "description": "Ministry of Sports, Culture and Community Development is the desk residents of Commonwealth of Dominica use for Community-centre booking, Sports-club grant, and Cultural event permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Community-centre booking",
+          "description": "Community-centre booking is a live service of Ministry of Sports, Culture and Community Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sports-club grant",
+          "description": "Sports-club grant is a live service of Ministry of Sports, Culture and Community Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Cultural event permit",
+          "description": "Cultural event permit is a live service of Ministry of Sports, Culture and Community Development. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Community-centre booking file was sent back because the name on the form does not match the civil register used by Ministry of Sports, Culture and Community Development.",
+        "The receipt for Sports-club grant is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Cultural event permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Community-centre booking, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Sports-club grant, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Community-centre booking",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Sports, Culture and Community Development. Ask whether Community-centre booking is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Community-centre booking with the name and date already held for Sports-club grant."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Cultural event permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Human Resource Planning and Vocational Training",
+      "description": "Ministry of Education, Human Resource Planning and Vocational Training is the desk residents of Commonwealth of Dominica use for Primary-school placement, CSEC transcript request to the ministry, and TVET enrolment. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Primary-school placement",
+          "description": "Primary-school placement is a live service of Ministry of Education, Human Resource Planning and Vocational Training. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "CSEC transcript request to the ministry",
+          "description": "CSEC transcript request to the ministry is a live service of Ministry of Education, Human Resource Planning and Vocational Training. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "TVET enrolment",
+          "description": "TVET enrolment is a live service of Ministry of Education, Human Resource Planning and Vocational Training. The counter in Commonwealth of Dominica records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Primary-school placement file was sent back because the name on the form does not match the civil register used by Ministry of Education, Human Resource Planning and Vocational Training.",
+        "The receipt for CSEC transcript request to the ministry is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts TVET enrolment without travelling twice."
+      ],
+      "documentTips": [
+        "For Primary-school placement, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For CSEC transcript request to the ministry, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Primary-school placement",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Education, Human Resource Planning and Vocational Training. Ask whether Primary-school placement is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Primary-school placement with the name and date already held for CSEC transcript request to the ministry."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about TVET enrolment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
